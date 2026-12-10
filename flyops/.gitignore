@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+
+# Editor and operating system
+.vscode/
+.DS_Store
+Thumbs.db
